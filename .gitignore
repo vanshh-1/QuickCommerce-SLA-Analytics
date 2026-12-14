@@ -1,0 +1,17 @@
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+
+# Secrets & environment variables
+.env
+*.secret
+
+# Power BI & OS temporary files
+~$*.pbix
+*.tmp
+.DS_Store
+Thumbs.db
