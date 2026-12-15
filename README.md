@@ -55,3 +55,8 @@ Quick-commerce operations teams lose margin and customer retention when orders b
     ├── DATA_DICTIONARY.md
     ├── METHODOLOGY.md
     └── README.md
+
+## How to Reproduce
+1. **Install Dependencies & Run Python ETL:** Install packages via `pip install -r requirements.txt`, then run `python scripts/01_generate_raw_logs.py` and `python scripts/02_audit_and_clean.py` to generate the 43,882 audited records in `data/cleaned/cleaned_delivery_logs.csv`.
+2. **Load MySQL Database:** Execute `sql/01_create_schema.sql` in MySQL Workbench or DBeaver, set your `MYSQL_PASSWORD` environment variable, run `python scripts/03_load_to_mysql.py`, and run `sql/02_sla_bottleneck_diagnostics.sql` and `sql/03_powerbi_views.sql`.
+3. **Open Power BI Dashboard:** Open `powerbi/QuickCommerce_SLA_Control.pbix` in Power BI Desktop, go to **Transform data → Data source settings** to point the CSV source to your local `data/cleaned/cleaned_delivery_logs.csv` path, and click **Refresh**.
