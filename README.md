@@ -1,7 +1,5 @@
 # Quick-Commerce Delivery SLA & Operations Bottleneck Analytics
 
-**Author:** Vansh | [GitHub (@vanshh-1)](https://github.com/vanshh-1)
-
 End-to-end operational analytics pipeline auditing **45,000** quick-commerce delivery logs across five Indian metro cities (**Bengaluru, Mumbai, Delhi NCR, Hyderabad, Pune**) to isolate 30-minute SLA breach drivers and simulate kitchen preparation improvements.
 
 ## Business Problem
